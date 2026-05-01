@@ -9,7 +9,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-gradient-to-r from-staa-dark-green via-staa-light-green to-staa-white text-black shadow-lg z-50">
+    <nav className="fixed top-0 left-0 right-0 bg-staa-dark-green text-white shadow-lg z-50">
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center py-4">
           
@@ -27,12 +27,12 @@ export default function Navbar() {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex space-x-8">
-            <Link to="/" className="hover:text-staa-light-green transition">Home</Link>
-            <Link to="/about" className="hover:text-staa-light-green transition">About</Link>
-            <Link to="/academics" className="hover:text-staa-light-green transition">Academics</Link>
-            <Link to="/faculty" className="hover:text-staa-light-green transition">Faculty</Link>
-            <Link to="/admissions" className="hover:text-staa-light-green transition">Admissions</Link>
-            <Link to="/contact" className="hover:text-staa-light-green transition">Contact</Link>
+            <Link to="/" className="font-bold hover:text-gray-200 transition">Home</Link>
+            <Link to="/about" className="font-bold hover:text-gray-200 transition">About</Link>
+            <Link to="/academics" className="font-bold hover:text-gray-200 transition">Academics</Link>
+            <Link to="/faculty" className="font-bold hover:text-gray-200 transition">Faculty</Link>
+            <Link to="/admissions" className="font-bold hover:text-gray-200 transition">Admissions</Link>
+            <Link to="/contact" className="font-bold hover:text-gray-200 transition">Contact</Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -47,12 +47,12 @@ export default function Navbar() {
         {/* Mobile Menu */}
         {isOpen && (
           <div className="md:hidden pb-4 space-y-2">
-            <Link to="/" className="block py-2 hover:text-staa-light-green transition">Home</Link>
-            <Link to="/about" className="block py-2 hover:text-staa-light-green transition">About</Link>
-            <Link to="/academics" className="block py-2 hover:text-staa-light-green transition">Academics</Link>
-            <Link to="/faculty" className="block py-2 hover:text-staa-light-green transition">Faculty</Link>
-            <Link to="/admissions" className="block py-2 hover:text-staa-light-green transition">Admissions</Link>
-            <Link to="/contact" className="block py-2 hover:text-staa-light-green transition">Contact</Link>
+            <Link to="/" className="block py-2 font-bold hover:text-gray-200 transition">Home</Link>
+            <Link to="/about" className="block py-2 font-bold hover:text-gray-200 transition">About</Link>
+            <Link to="/academics" className="block py-2 font-bold hover:text-gray-200 transition">Academics</Link>
+            <Link to="/faculty" className="block py-2 font-bold hover:text-gray-200 transition">Faculty</Link>
+            <Link to="/admissions" className="block py-2 font-bold hover:text-gray-200 transition">Admissions</Link>
+            <Link to="/contact" className="block py-2 font-bold hover:text-gray-200 transition">Contact</Link>
           </div>
         )}
       </div>

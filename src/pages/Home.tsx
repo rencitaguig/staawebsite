@@ -3,21 +3,21 @@ import { Award, Users, BookOpen, Heart } from 'lucide-react';
 
 // 1. Import the image. 
 // Assuming Home.jsx is in src/pages/ or src/components/, use "../assets/..."
-import heroImage from '../assets/hero_image.jpg';
+import heroImage from '../assets/hero2_image.jpg';
 
 export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
       <section 
-        className="relative text-white py-20 bg-cover bg-center"
+        className="relative text-white py-40 bg-cover bg-center"
         style={{
           // 2. Use the imported variable here
           backgroundImage: `url(${heroImage})`,
         }}
       >
-        {/* Green Overlay with 50% Opacity */}
-        <div className="absolute inset-0 bg-staa-green opacity-50"></div>
+        {/* Green to White Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-staa-green to-black opacity-75"></div>
         
         {/* Content */}
         <div className="relative container mx-auto px-4 text-center">
